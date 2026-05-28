@@ -1,0 +1,5 @@
+*.pk
+*.pkl
+*.h5
+*.pickle
+node_modules/
